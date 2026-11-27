@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vesperion – Quiz de cultura geral / General knowledge quiz</title>
 <meta name="description" content="Vesperion: jogo de perguntas de cultura geral para Android, com roleta, duelos contra o CPU, cartas, música e o Mestre. / A general knowledge trivia game for Android with a wheel, duels, cards, music and the Master.">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAABtElEQVR4Xu2YMW7DMAxFlaLIkrU9QYeeJZdo79ZL5DQ5QecsmYLCAKFQJEVKdBgXfMgSQJb+56ds2bu3z++yZV62LP6PNBBNJhBNJhBNJhBNJhBNJhBNJhBNJhDNq6OA35+zfrb3rw/9YIEpAybFCHTtsJ8RAzO6OWBOqxODga7uw/HKCmy4nPbkYKuTnearBCddUEzqs44vpR9IxwApXa40V1pg4HKhryQDSL2mQ7rqFwam4jywBmr1mvVK0arXe0Bzkh7oJ/Ha6vVu69qR/UwkAOOUhderaRlYAuWAExhQL3A4XpefNEgHTIJycDjMcXfMWjdnQ7npBe4M+JbfHTIEhwT0ne3SS4hVDDySNEDBbc35LdtylwDcYtdYaR5QVT8KHFqI3JqX076uAvoLzG9rbMA3hEW3S55k+UthDnMPOAspz6Td8xzdQnWTKetnbQbl+Hp18jT6f98HFrb9RgaQNuQmfpZ34hrOxtg9sbu1yI5vUX2VQHSdzKDUDRi+CwGwhqMTq+4pA60TYcdzDCtGjCSwtiYTDmehWNJANJlANJlANJlANJlANJlANJlANJtP4Aa+f8q7ZlbHHwAAAABJRU5ErkJggg==">
+<link rel="canonical" href="https://walkerofsigma.github.io/General-Culture-Quiz/jogo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vesperion">
+<meta property="og:title" content="Vesperion – Quiz de cultura geral">
+<meta property="og:description" content="Quiz de cultura geral para Android com roleta, duelos, cartas e o Mestre. Gratuito.">
+<meta property="og:url" content="https://walkerofsigma.github.io/General-Culture-Quiz/jogo.html">
+<meta property="og:image" content="https://walkerofsigma.github.io/General-Culture-Quiz/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://walkerofsigma.github.io/General-Culture-Quiz/og.jpg">
 <style>
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;background:#0a1236}
@@ -116,4 +128,9 @@ var nl=(navigator.language||'pt').toLowerCase();set(nl.indexOf('pt')===0?'pt':'e
 var lb=document.getElementById('lb'),li=document.getElementById('lbi');
 function op(i){li.src=BIG[i.getAttribute('data-big')];li.alt=i.alt;lb.classList.add('on');document.body.style.overflow='hidden';}
 function cl(){lb.classList.remove('on');li.removeAttribute('src');document.body.style.overflow='';}
-docume
+document.querySelectorAll('img[data-big]').forEach(function(i){i.addEventListener('click',function(){op(i)});i.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();op(i)}});});
+lb.addEventListener('click',cl);document.addEventListener('keydown',function(e){if(e.key==='Escape')cl()});
+})();
+</script>
+</body>
+</html>
