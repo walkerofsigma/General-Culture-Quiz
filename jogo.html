@@ -207,6 +207,23 @@ footer p{margin:0 0 6px}footer a{color:#bfe8ff}
 .js .rv.in{opacity:1;transform:none}
 .js .rv.d1{transition-delay:.12s}.js .rv.d2{transition-delay:.24s}.js .rv.d3{transition-delay:.36s}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+
+/* novidades 1.0.7 */
+.nov{border:1px solid var(--line);border-radius:26px;padding:0;max-width:min(620px,calc(100vw - 32px));width:100%;background:radial-gradient(600px 260px at 50% 0,rgba(240,199,90,.14),transparent 70%),linear-gradient(180deg,#0d1735,#070d24);color:var(--tx);box-shadow:0 40px 90px -20px rgba(0,0,0,.9),0 0 60px -20px rgba(240,199,90,.4);margin:auto;overflow:visible}
+.nov::backdrop{background:rgba(3,6,18,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.nov .in{padding:38px 34px 32px;max-height:calc(100vh - 40px);overflow:auto;border-radius:26px}
+.nov h2{font-size:clamp(30px,5vw,40px);margin:0 0 6px}
+.nov .lede{font-size:16px;margin-bottom:22px}
+.nov ol{list-style:none;display:grid;gap:14px;counter-reset:n}
+.nov li{counter-increment:n;position:relative;border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px 62px;background:rgba(13,23,53,.7)}
+.nov li::before{content:counter(n);position:absolute;left:18px;top:16px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 15px var(--serif);color:#1a1405;background:linear-gradient(180deg,#ffe9a3,var(--gold) 55%,var(--gold2))}
+.nov li h3{font:700 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--cy);margin-bottom:5px}
+.nov li{display:flex;align-items:center;min-height:62px}.nov li p{font-size:15px;color:#fff;line-height:1.5;color:var(--mut)}
+.nov .x{position:absolute;right:14px;top:14px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:rgba(10,19,48,.8);color:#fff;font:400 22px/1 var(--sans);cursor:pointer;z-index:2}
+.nov .x:hover{border-color:var(--gold)}
+.btn.nv{box-shadow:0 0 0 1.5px var(--cy) inset;color:var(--cy)}
+.btn.nv:hover{box-shadow:0 0 0 1.5px var(--cy) inset,0 0 40px -8px rgba(95,227,255,.7)}
+@media(max-width:520px){.nov .in{padding:32px 18px 24px}.nov li{padding:14px 14px 14px 56px}.nov li::before{left:14px;top:14px}}
 </style>
 </head>
 <body>
@@ -227,6 +244,7 @@ footer p{margin:0 0 6px}footer a{color:#bfe8ff}
 <div class="cta-row">
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.ruialmeida.vesperion"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.2v17.6a1 1 0 0 0 1.5.9l14.6-8.8a1 1 0 0 0 0-1.8L6.5 2.3A1 1 0 0 0 5 3.2z"/></svg><span lang="pt">Instalar na Google Play</span><span lang="en">Get it on Google Play</span></a>
 <a class="btn ghost" href="#jogo"><span lang="pt">Ver como se joga</span><span lang="en">See how it plays</span></a>
+<button class="btn ghost nv" type="button" id="novBtn" aria-haspopup="dialog"><span lang="pt">Novidades na 1.0.7</span><span lang="en">What's new in 1.0.7</span></button>
 </div>
 <div class="facts"><span lang="pt">Gratuito</span><span lang="en">Free</span><span lang="pt">Português e inglês</span><span lang="en">Portuguese and English</span><span lang="pt">Sem criar conta</span><span lang="en">No account needed</span></div>
 </div>
@@ -349,6 +367,23 @@ footer p{margin:0 0 6px}footer a{color:#bfe8ff}
 <div class="qrw rv d3"><div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 148" role="img" aria-label="QR"><g transform="scale(4)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#050a1c" d="M0 0.5h7m1 0h2m1 0h2m5 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h7m-37 1h1m5 0h1m1 0h2m1 0h5m3 0h3m1 0h1m1 0h1m2 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m2 0h2m2 0h2m3 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m2 0h1m3 0h5m1 0h1m2 0h2m3 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m3 0h3m1 0h1m4 0h1m2 0h1m1 0h3m3 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h1m1 0h1m2 0h2m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m-29 1h1m1 0h2m1 0h3m3 0h2m1 0h3m2 0h3m1 0h2m1 0h3m1 0h1m2 0h1m1 0h2m-34 1h2m6 0h1m1 0h1m1 0h3m3 0h1m1 0h1m4 0h2m1 0h1m3 0h1m-36 1h2m4 0h1m1 0h2m1 0h5m2 0h1m3 0h4m2 0h2m-30 1h1m2 0h1m1 0h1m1 0h1m6 0h2m2 0h2m2 0h1m1 0h3m4 0h1m2 0h1m-34 1h1m1 0h1m1 0h3m1 0h4m1 0h1m1 0h2m2 0h1m1 0h1m1 0h4m1 0h4m1 0h3m-37 1h1m1 0h3m2 0h4m1 0h1m2 0h2m2 0h1m1 0h1m4 0h8m1 0h2m-37 1h1m3 0h5m1 0h2m4 0h4m1 0h1m2 0h2m3 0h1m2 0h1m1 0h2m-35 1h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h4m2 0h2m3 0h1m1 0h5m2 0h2m-32 1h3m1 0h2m1 0h7m1 0h3m2 0h2m4 0h1m1 0h4m-37 1h2m2 0h1m3 0h1m1 0h2m1 0h2m1 0h1m2 0h6m2 0h1m2 0h1m2 0h1m1 0h2m-36 1h2m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h2m2 0h1m2 0h1m1 0h1m1 0h4m2 0h1m2 0h2m-37 1h2m6 0h1m2 0h2m1 0h1m2 0h1m1 0h1m2 0h2m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1m-36 1h1m3 0h3m1 0h2m3 0h2m1 0h3m1 0h2m4 0h4m1 0h2m3 0h1m-33 1h1m3 0h1m5 0h1m1 0h1m1 0h3m1 0h2m1 0h1m2 0h1m4 0h1m-30 1h4m3 0h1m1 0h2m1 0h2m3 0h5m3 0h3m-32 1h2m1 0h2m2 0h1m2 0h1m1 0h3m1 0h1m1 0h2m2 0h4m1 0h1m1 0h1m2 0h5m-31 1h3m3 0h2m4 0h1m1 0h2m1 0h1m1 0h2m2 0h2m1 0h1m1 0h2m-35 1h3m3 0h1m3 0h1m4 0h3m1 0h1m3 0h1m2 0h4m1 0h1m2 0h2m-36 1h4m1 0h2m1 0h2m4 0h2m1 0h5m1 0h3m1 0h1m4 0h1m1 0h1m-36 1h1m2 0h1m1 0h1m3 0h1m2 0h2m2 0h1m4 0h1m1 0h2m1 0h7m-30 1h1m2 0h2m2 0h1m1 0h4m2 0h1m1 0h4m1 0h8m1 0h1m-27 1h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h4m2 0h1m3 0h1m1 0h3m-37 1h7m1 0h2m2 0h1m2 0h3m2 0h2m3 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m-37 1h1m5 0h1m1 0h1m2 0h4m4 0h1m6 0h1m1 0h1m3 0h1m3 0h1m-37 1h1m1 0h3m1 0h1m2 0h4m5 0h1m3 0h1m1 0h1m1 0h1m1 0h6m-34 1h1m1 0h3m1 0h1m1 0h3m1 0h4m2 0h1m1 0h2m1 0h1m1 0h1m3 0h2m1 0h1m1 0h1m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m5 0h1m1 0h5m1 0h4m2 0h1m1 0h1m1 0h3m-35 1h1m5 0h1m4 0h1m1 0h2m1 0h1m3 0h1m3 0h2m5 0h4m-35 1h7m1 0h2m2 0h4m1 0h1m1 0h1m4 0h3m2 0h2m1 0h5"/></g></svg></div><span lang="pt">Aponta a câmara para instalar</span><span lang="en">Point your camera to install</span></div>
 </div>
 </div>
+<dialog class="nov" id="nov" aria-labelledby="novT">
+<button class="x" type="button" id="novX" aria-label="Fechar / Close">&times;</button>
+<div class="in">
+<p class="eyebrow"><span lang="pt">Atualização</span><span lang="en">Update</span></p>
+<h2 id="novT"><span lang="pt">Novidades na <em>1.0.7</em></span><span lang="en">What's new in <em>1.0.7</em></span></h2>
+<p class="lede"><span lang="pt">O que muda na versão 1.0.7 do Vesperion.</span><span lang="en">What changes in Vesperion version 1.0.7.</span></p>
+<ol>
+<li><p><span lang="pt">Minijogo do Mestre renovado (50 patamares, cores novas, jokers e ajuda quando demoras)</span><span lang="en">Renewed Master minigame (50 levels, new colours, jokers and a hint when you take too long)</span></p></li>
+<li><p><span lang="pt">Recorde de rubis em cada volta completa</span><span lang="en">Ruby record on every full lap</span></p></li>
+<li><p><span lang="pt">Dragão desbloqueado para os 10 primeiros do torneio</span><span lang="en">Dragon unlocked for the top 10 of the tournament</span></p></li>
+<li><p><span lang="pt">Dragão e Mestre um pouco mais fáceis</span><span lang="en">Dragon and Master a little easier</span></p></li>
+<li><p><span lang="pt">Estatísticas de moedas corrigidas</span><span lang="en">Coin statistics fixed</span></p></li>
+<li><p><span lang="pt">Corrigido o cabelo da Gata no resultado do duelo e uma faixa escura nos duelos</span><span lang="en">Fixed the Cat's hair on the duel result and a dark band in duels</span></p></li>
+<li><p><span lang="pt">Minijogo melhorado em telemóveis recentes</span><span lang="en">Minigame improved on recent phones</span></p></li>
+</ol>
+</div>
+</dialog>
 </main>
 
 <footer><div class="wrap">
@@ -434,6 +469,16 @@ function draw(){cx.clearRect(0,0,W,H);for(var i=0;i<S.length;i++){var o=S[i];o.a
  for(var j=M.length-1;j>=0;j--){var m=M[j];m.x+=m.vx;m.y+=m.vy;m.l-=.014;if(m.l<=0){M.splice(j,1);continue}var g=cx.createLinearGradient(m.x,m.y,m.x-m.vx*7,m.y-m.vy*7);g.addColorStop(0,'rgba(255,240,190,'+m.l+')');g.addColorStop(1,'rgba(255,240,190,0)');cx.globalAlpha=1;cx.strokeStyle=g;cx.lineWidth=1.6*dpr;cx.beginPath();cx.moveTo(m.x,m.y);cx.lineTo(m.x-m.vx*7,m.y-m.vy*7);cx.stroke()}
  cx.globalAlpha=1;if(!reduce)requestAnimationFrame(draw)}
 draw();
+})();
+</script>
+<script>
+(function(){var d=document.getElementById('nov'),b=document.getElementById('novBtn'),x=document.getElementById('novX');
+if(!d||!b)return;
+function open(){if(typeof d.showModal==='function'){d.showModal()}else{d.setAttribute('open','')}document.documentElement.style.overflow='hidden'}
+function close(){if(typeof d.close==='function'){d.close()}else{d.removeAttribute('open')}document.documentElement.style.overflow=''}
+b.addEventListener('click',open);x.addEventListener('click',close);
+d.addEventListener('click',function(e){if(e.target===d)close()});
+d.addEventListener('close',function(){document.documentElement.style.overflow=''});
 })();
 </script>
 </body>
